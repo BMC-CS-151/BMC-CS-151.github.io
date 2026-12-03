@@ -283,7 +283,7 @@
       date: 2026-12-03
       title: Lecture 24 <br> Graphs
       readings: ~
-      recording: ~
+      slides: "slides/lecture24.pdf"
       assignments:
           - 
             title: "⚠️ Quiz 8 - Sorting and AVL Trees"
